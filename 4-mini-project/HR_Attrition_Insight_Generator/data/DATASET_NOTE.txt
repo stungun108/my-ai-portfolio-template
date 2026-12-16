@@ -1,0 +1,1 @@
+This is a synthetic demonstration dataset with 180 fictional employee records. It contains no real employee information. Use it for development/testing only.
