@@ -4,8 +4,8 @@
 
 ### AI-Assisted Python Development Project
 
-**Developer:** Surendhar B  
-**Register Number:** 44130475
+**Developer:** Srishreya Anand 
+**Register Number:** 44130467
 
 **Project Type:** AI Coding  
 **Framework:** Streamlit  
