@@ -189,5 +189,5 @@ By combining Streamlit, Pandas, Regular Expressions and PDF processing, the appl
 
 ---
 
-**Developed by Surendhar B**  
-**Register Number: 44130475**
+**Developed by Srishreya Anand**  
+**Register Number: 44130467**   
