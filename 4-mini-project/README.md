@@ -1,69 +1,70 @@
-**My AI Portfolio
-Name: Srishreya Anand 
-Course: T.I.M.E. Generative AI Module
-Batch / Year: Electronics and Communication Engineering
-GitHub: stungun108
+# Individual AI Mini-Project
+# HR Attrition Insight Generator
 
+## Student Information
 
-About me
-I am an Electronics and Communication Engineering student exploring practical uses of generative AI. In this module I focused on prompt design, verifying AI output, building small working tools with Streamlit, and applying responsible-AI checks (no invented data, secrets outside code, deterministic calculations for money).
+- **Name:** Srishreya Anand
+- **Course:** T.I.M.E. Generative AI Module
+- **Department:** Electronics and Communication Engineering (ECE)
+- **GitHub Username:** stungun108
+- **Project ID:** AI-06
+- **Project Category:** Individual AI Mini-Project
 
-Skills I learned
-Prompt engineering (ROLE · TASK · CONTEXT · CONSTRAINTS · FORMAT)
-Comparing AI tools (ChatGPT, Claude, Gemini, Copilot) with scored before/after tests
-Building and deploying Streamlit apps
-Data analysis with Python and Pandas
-Using the Groq API (GPT-OSS 120B) for grounded recommendations
-Finding and fixing bugs in AI-generated code
-Automated testing with unittest
-Responsible AI practices (API keys in secrets, no hallucinated numbers, measured vs assumed)
-Live demos
-Project	Live link
-Household Energy Advisor (mini-project)	Open app
-Invoice Extractor (AI coding)	Open app
-Project source (Energy Advisor): github.com/Shrinisd/household-energy-advisor
+## About Me
 
-My work
-Day	Folder	What is inside
-2	1-prompt-templates	5 improved prompts (weak → improved), scores per tool, scoresheet with overall best tool (Claude)
-3–4	2-ai-coding	Streamlit invoice extractor written with AI help; bug found (“Grand Total” not matched) and fixed; live demo + log.md
-4	3-productivity	Project presentation (PDF + PPTX), README with live app link and verification notes
-5	4-mini-project	Full Household Energy Advisor: CSV analysis, bill calculator, Groq recommendations, 14/14 tests, responsible-AI rules
-5	5-reflection.md	What AI did well, where it failed, what I learned, what I will do differently
-Portfolio structure
-github-template-kit-44130889/
-├── README.md                 ← you are here
-├── 1-prompt-templates/
-│   ├── prompt-01.md … prompt-05.md
-│   └── scoresheet.md
-├── 2-ai-coding/
-│   ├── app.py
-│   ├── log.md
-│   ├── sample_invoices/
-│   └── screenshots/
-├── 3-productivity/
-│   ├── Household_Energy_Advisor_Presentation.pdf
-│   ├── …Presentation.pptx
-│   └── README.md
-├── 4-mini-project/
-│   └── household-energy-advisor/
-│       ├── app.py, analysis.py, billing.py, ai_advisor.py
-│       ├── prompts/, data/, tests, test-log.md
-│       └── README.md
-└── 5-reflection.md
-Quick highlights
-Prompt scores improved on all 5 prompts after adding structure (e.g. prompt-01: 1.8 → 3.9).
-Overall best tool on the scoresheet: Claude (top or tied most often).
-AI coding: Invoice extractor live; fixed a pattern bug when the total label was “Grand Total”.
-Mini-project: Working Streamlit app + 14 automated tests all passing; bills calculated in Python, not by the LLM.
-Reflection: Honest notes on format failures, missing context, and the need to always verify AI output.
-Submission checklist
- Working individual AI mini-project (live demo)
- Tested with multiple inputs; tests documented
- One improvement + re-test documented (invoice total labels; prompt rewrites)
- README with name, course, skills, and folder links
- Five prompt templates with before/after and results
- One AI coding fix with explanation
- Productivity samples (presentation + supporting notes)
- Mini-project evidence in the repository
- Reflection note complete**
+I am an Electronics and Communication Engineering student interested in Python programming, data analytics and Generative AI. Through this project, I explored how AI APIs and data analysis can be combined to build a practical application.
+
+## Project Overview
+
+The HR Attrition Insight Generator is a Python-based Streamlit application that analyses employee attrition patterns and generates an AI-assisted HR report.
+
+It helps users understand employee turnover patterns through statistical analysis, interactive visualisations and evidence-based recommendations.
+
+## Problem Statement
+
+Employee attrition can affect organisational productivity and workforce planning. This project aims to provide an analytical tool that identifies patterns in employee attrition and generates useful insights to support HR decision-making.
+
+## Technologies Used
+
+- Python
+- Streamlit
+- Pandas
+- Groq API
+- GPT-OSS 120B
+- Git and GitHub
+- Streamlit Community Cloud
+
+## Key Features
+
+1. CSV upload for employee data.
+2. Dataset validation and error handling.
+3. Calculation of overall attrition statistics.
+4. Attrition analysis by department.
+5. Attrition analysis by overtime status.
+6. Attrition analysis by job satisfaction.
+7. AI-generated leadership briefing.
+8. Identification of three major risk factors.
+9. Generation of three retention actions.
+10. Downloadable HR briefing report.
+
+## AI Integration
+
+The application integrates the Groq API using the `openai/gpt-oss-120b` model.
+
+Pandas performs statistical calculations locally. Only aggregated statistics are sent to the AI model to generate the leadership briefing, risk factors and retention actions.
+
+## Responsible AI Practices
+
+- Employee-level records and IDs are not sent to the AI model.
+- Synthetic sample data is used for demonstration.
+- Calculated statistics are verified locally using Pandas.
+- AI-generated insights are treated as recommendations, not facts.
+- Correlation is not treated as proof of causation.
+- API keys are stored securely using Streamlit Secrets.
+
+## Project Structure
+
+```text
+HR_Attrition_Insight_Generator/
+│
+├── app
