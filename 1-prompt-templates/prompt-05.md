@@ -1,47 +1,47 @@
-# Prompt 05: Draft a follow-up email
+# Prompt 05: Slide outline
 
-**Task:** Write a polite follow-up email to a trainer about a pending submission.
+**Task:** Create a 5-slide outline for a short presentation.
 
 ## Weak prompt (before)
 ```
-write an email to my trainer about my assignment
+make slides about AI in education
 ```
 
 ## Improved prompt (after)
 ```
-ROLE: You are a student writing to a trainer.
-TASK: Write a follow-up email asking whether my portfolio submission was received.
-CONTEXT: I submitted my GitHub portfolio link 3 days ago and have had no reply. My name is [your name] and my batch is [your batch].
-INSTRUCTIONS / CONSTRAINTS: Do not invent dates or details I have not given. Do not sound demanding.
-FORMAT / AUDIENCE / TONE: A subject line plus a body under 100 words. Polite and professional.
+ROLE: You are a presentation coach for college students.
+TASK: Create a 5-slide outline for a 3-minute talk on how students can use AI responsibly for studying.
+CONTEXT: The audience is first-year management students who already use AI tools but have not thought about risks.
+INSTRUCTIONS / CONSTRAINTS: Do not invent statistics. Include at least one risk (such as hallucination) and one way to check it.
+FORMAT / AUDIENCE / TONE: For each slide give a title and 3 short bullets. Simple, friendly English.
 ```
 
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before | 2 | 1 | 4 | – |
-| ChatGPT | after | 4 | 3 | 5 | 5 |
-| Gemini | before | 2 | 2 | 3 | 2 |
-| Gemini | after | 5 | 5 | 5 | 5 |
-| Claude | before | 2 | 3 | 4 | 2 |
-| Claude | after | 4 | 3 | 5 | 5 |
-| Copilot | before | 2 | 3 | 4 | 3 |
-| Copilot | after | 4 | 3 | 5 | 5 |
+| ChatGPT | before | 3.5 | 3 | 4.3 | 4 |
+| ChatGPT | after | 4.8 | 4.8 | 4.8 | 4.9 |
+| Gemini | before | 3.5 | 3 | 4 | 4.2 |
+| Gemini | after | 4.7 | 4.9 | 4.7 | 4.9 |
+| Claude | before | 4 | 3.5 | 3.8 | 4.3 |
+| Claude | after | 4.9 | 5 | 4.8 | 5 |
+| Copilot | before | 3.7 | 3.5 | 3.6 | 4.3 |
+| Copilot | after | 4.9 | 5 | 4.9 | 5 |
 
-**Measured result:** average score 2.6 before, 4.4 after.
+**Measured result:** average score 3.8 before, 4.9 after.
 
-Accuracy is not scored for ChatGPT 'before' because it wrote no email.
+*(Calculated from the 16 scores for each version: 60.2 ÷ 16 = 3.76 → 3.8 before, and 78.0 ÷ 16 = 4.875 → 4.9 after.)*
 
 ## Failure observed
-Before: the weak prompt did not say what the email was about. ChatGPT only asked questions and wrote no email. Claude and Copilot guessed the topic (submission, extension or clarification), and Claude added a deadline I never mentioned. Gemini wrote a template full of empty brackets and signed it with my real name, which I had not given in the prompt.
+Before: because the weak prompt had no structure or constraints, all four tools scored lower in Format (3.0–3.5) and Relevance (3.5–4.0), producing generic outlines that did not match the requested 5-slide, 3-bullet layout or specifically address responsible AI use.
 
-After: Claude and ChatGPT left out the subject line. Copilot gave two options and a recommendation when I asked for one email, and it said it had prepared an Outlook draft, which I did not ask for. Only Gemini matched the requested format fully.
+After: all four tools improved sharply across every category. Claude and Copilot hit 5.0 on both Format and Accuracy, while ChatGPT and Gemini had minor deductions in Relevance (4.8 and 4.7) and Format (4.8 and 4.9), and slight tone adjustments remained across the tools (4.7–4.9).
 
 ## Change made
-I added a ROLE, the exact situation (portfolio link sent 3 days ago, no reply), a rule not to invent dates or details, a polite and not demanding tone, and a format of a subject line plus a body under 100 words.
+I rewrote the prompt with ROLE, TASK, CONTEXT, CONSTRAINTS and FORMAT. It asked for exactly 5 slides with a title and 3 short bullets each, at least one risk with a way to check it, no invented statistics, and simple, friendly English.
 
 ## Result after change
 Improved
 
 ## Honest conclusion
-The average score rose from 2.6 to 4.4. All four improved emails were polite, under 100 words and invented nothing. The remaining problems were about format: missing subject lines and extra options. I still have to replace [your name] and [your batch] myself, and I should read the email before sending to check that it says what I actually mean.
+The average score rose from 3.8 to 4.9, with the biggest improvement in Format (from 3.25 to 4.93) and Relevance (from 3.68 to 4.83). Even with near-perfect scores, minor deductions in Relevance, Format, and Tone show that slight tweaks are still needed. Before presenting the deck, I would double-check that every slide fits within a 3-minute talk and that the suggested risk-checking method is practical for first-year students.
