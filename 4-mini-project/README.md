@@ -67,4 +67,33 @@ Pandas performs statistical calculations locally. Only aggregated statistics are
 ```text
 HR_Attrition_Insight_Generator/
 │
-├── app
+├── app.py
+├── data/
+│   └── employee_attrition.csv
+├── prompts/
+│   └── attrition_prompt.txt
+├── requirements.txt
+├── README.md
+└── test-log.md
+```
+
+## Live Application
+
+[Open HR Attrition Insight Generator](https://my-ai-portfolio-template-4bvhn7ffsrkpcycrrqwbde.streamlit.app/)
+
+## GitHub Repository
+
+[View Project Source Code](https://github.com/stungun108/my-ai-portfolio-template/tree/main/4-mini-project/HR_Attrition_Insight_Generator)
+
+## Learning Outcomes
+
+- Learned to build and deploy a Streamlit application.
+- Improved Python and Pandas data-analysis skills.
+- Integrated a Generative AI model through an API.
+- Understood API key management and deployment secrets.
+- Practised data validation and application testing.
+- Learned the importance of responsible AI and output verification.
+
+## Conclusion
+
+This project demonstrates how Python-based data analysis and Generative AI can be combined to develop an HR analytics application. It provided practical experience in application development, API integration, deployment and responsible use of AI.
