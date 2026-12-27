@@ -1,4 +1,4 @@
-# Prompt 01: GATE 2028 Preparation Roadmap
+# Prompt 02: GATE 2028 Preparation Roadmap
 
 **Task:** Generate a structured, realistic study roadmap to help an ECE student prepare for the GATE 2028 examination.
 
