@@ -1,7 +1,7 @@
 import json
 import os
 from pathlib import Path
-
+ 
 import pandas as pd
 import streamlit as st
 from dotenv import load_dotenv
@@ -96,7 +96,7 @@ def get_ai_report(overall, department_stats, overtime_stats, satisfaction_stats)
         "job_satisfaction": satisfaction_stats.to_dict(orient="records")
     }
 
-    prompt_template = Path("prompts/attrition_prompt.txt").read_text(encoding="utf-8")
+    prompt_template = (Path(__file__).resolve().parent / "prompts" / "attrition_prompt.txt").read_text(encoding="utf-8")
     prompt = prompt_template + "\n\nAGGREGATED DATA (JSON):\n" + json.dumps(aggregate_payload, ensure_ascii=False)
 
     client = Groq(api_key=api_key)
